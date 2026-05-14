@@ -1,0 +1,3 @@
+2026-05-08 15:22:34 | INFO     | trading_bot | Logging initialised. Log file: logs\trading_bot_20260508_152234.log
+2026-05-08 15:22:52 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-05-08 15:22:52 | INFO     | trading_bot.orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01'}

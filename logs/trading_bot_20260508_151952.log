@@ -1,0 +1,11 @@
+2026-05-08 15:19:52 | INFO     | trading_bot | Logging initialised. Log file: logs\trading_bot_20260508_151952.log
+2026-05-08 15:20:42 | ERROR    | trading_bot | Unexpected error: BinanceClient.__init__() got an unexpected keyword argument 'api_key'
+Traceback (most recent call last):
+  File "C:\Users\KIIT\OneDrive\Desktop\trading_bot\cli.py", line 71, in wrapper
+    return fn(*args, **kwargs)
+  File "C:\Users\KIIT\OneDrive\Desktop\trading_bot\cli.py", line 235, in _send
+    with get_client() as client:
+         ~~~~~~~~~~^^
+  File "C:\Users\KIIT\OneDrive\Desktop\trading_bot\cli.py", line 64, in get_client
+    return BinanceClient(api_key=api_key, api_secret=api_secret)
+TypeError: BinanceClient.__init__() got an unexpected keyword argument 'api_key'

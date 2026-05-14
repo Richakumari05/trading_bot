@@ -1,0 +1,7 @@
+2026-05-08 14:22:05 | INFO     | trading_bot | Logging initialised. Log file: logs\trading_bot_20260508_142205.log
+2026-05-08 14:22:07 | INFO     | trading_bot.client | BinanceClient initialised. Base URL: https://testnet.binancefuture.com
+2026-05-08 14:22:07 | INFO     | trading_bot.orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01'}
+2026-05-08 14:22:07 | INFO     | trading_bot.client | Placing order → {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'recvWindow': 5000}
+2026-05-08 14:22:08 | DEBUG    | trading_bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → 400 | body: {"code":-1022,"msg":"Signature for this request is not valid."}
+2026-05-08 14:22:08 | DEBUG    | trading_bot.client | HTTP session closed.
+2026-05-08 14:22:08 | ERROR    | trading_bot | BinanceAPIError code=-1022 msg=Signature for this request is not valid.
